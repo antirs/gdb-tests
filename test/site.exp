@@ -1,0 +1,9 @@
+source $env(GDB_TESTSUITE)/site.exp
+
+set srcdir $env(GDB_TESTSUITE)
+
+set tests [glob -nocomplain gdb.guile/*]
+
+if {[llength $tests]} {
+    file copy -force -- {*}$tests ${srcdir}/gdb.guile
+}
