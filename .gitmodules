@@ -1,0 +1,4 @@
+[submodule "test/gdb-testsuite"]
+	path = test/gdb-testsuite
+	url = https://github.com/antirs/gdb-testsuite.git
+	branch = dev/enomem/gdb-guile-testsuite-16.3
